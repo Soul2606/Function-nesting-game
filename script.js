@@ -1,7 +1,8 @@
-
+//This is my solution, inspired by your approach
 let points = 0
 
 const tasks = []
+
 function schedule(value, delay) {
 	const task = {
 		value:value,
@@ -26,12 +27,12 @@ function update(deltaTime) {
 	}
 }
 
+
+schedule(1,1)
+
+
 setInterval(main, 50)
-
-schedule(2,1)
-
 let now = Date.now()
-let remainder = 0
 function main() {
 	// Delta time in seconds
 	const deltaTime = (Date.now() - now) / 1000
@@ -39,8 +40,6 @@ function main() {
 
 	update(deltaTime)
 
-	console.log(points)
+	document.getElementById('score').textContent = points
 
 }
-
-//generalize
