@@ -1,0 +1,27 @@
+
+body{
+    color: white;
+    background-color: rgb(41, 41, 43);
+}
+
+p{
+    margin: 5px 0;
+}
+
+.card{
+    border: solid white 1px;
+    min-width: 50px;
+}
+
+.card-slot{
+    min-height: 20px;
+    background-color: rgb(71, 71, 73);
+    flex-grow: 1;
+    z-index: -1;
+    grid-row: 1/2;
+}
+
+.card-slot-description{
+    margin: 0;
+    grid-row: 2/3;
+}
